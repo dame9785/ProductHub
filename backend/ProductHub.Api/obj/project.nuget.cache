@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "+rtJ1XycO1g=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\dame9\\Documents\\Projects\\ProductHub\\backend\\ProductHub.Api\\ProductHub.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dame9\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.9\\microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "C:\\Users\\dame9\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512"
+  ],
+  "logs": []
+}

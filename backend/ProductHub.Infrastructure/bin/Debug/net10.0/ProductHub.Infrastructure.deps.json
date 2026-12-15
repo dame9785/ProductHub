@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ProductHub.Infrastructure/1.0.0": {
+        "dependencies": {
+          "ProductHub.Application": "1.0.0",
+          "ProductHub.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ProductHub.Infrastructure.dll": {}
+        }
+      },
+      "ProductHub.Application/1.0.0": {
+        "dependencies": {
+          "ProductHub.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ProductHub.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ProductHub.Domain/1.0.0": {
+        "runtime": {
+          "ProductHub.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProductHub.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ProductHub.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ProductHub.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
