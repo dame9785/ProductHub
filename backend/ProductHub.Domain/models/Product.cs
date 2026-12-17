@@ -18,4 +18,10 @@ public class Product
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 
     public DateTime? UpdatedAt { get; set; }
+
+    public int CategoryId { get; set; }
+
+    public Category Category { get; set; } = null!;
+
+
 }
